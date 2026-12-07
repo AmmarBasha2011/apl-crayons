@@ -1,0 +1,20 @@
+{
+  "name": "crayons",
+  "package": "crayons",
+  "version": "1.0.0",
+  "title": "مكتبة crayons — مكتبة crayons للغة APL للغة APL",
+  "description": "مكتبة crayons للغة APL. كلمات عربية للغة APL تلف حزمة crayons.",
+  "entry": "crayons_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "crayons"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "crayons"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-crayons"
+}
